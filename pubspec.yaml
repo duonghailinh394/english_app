@@ -1,0 +1,41 @@
+name: english_app
+description: "Effortless English Reflex application optimized for Samsung Galaxy A55."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  shared_preferences: ^2.2.2
+  google_fonts: ^6.1.0
+  just_audio: ^0.9.36
+  just_audio_web: ^0.4.14
+  speech_to_text: ^7.4.0
+  flutter_tts: ^4.2.2
+
+  # 👉 Nâng cấp record lên phiên bản 6.x để tương thích hoàn toàn với interface mới, loại bỏ lỗi RecordLinux
+  record: ^6.1.0
+
+  flutter_local_notifications: ^17.2.2
+  timezone: ^0.9.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/audio/unit_01/
+    - assets/text/unit_01/
+    # ⭐ BỔ SUNG ASSETS CHO UNIT 2:
+    - assets/text/unit_02/
+    - assets/audio/unit_02/
+
+
